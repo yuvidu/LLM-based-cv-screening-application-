@@ -1,0 +1,51 @@
+test_case_id,candidate_name,expected_recommendation,actual_recommendation,recommendation_correct,expected_skills,predicted_skills,skill_TP,skill_FP,skill_FN,latency_seconds
+TC001,John Perera,MATCHED,MATCHED,True,"Python, Django, MySQL, REST APIs","Python, Django, MySQL, REST APIs",4,0,0,50.426
+TC002,Nimal Silva,MATCHED,PARTIALLY_MATCHED,False,"Python, Django, MySQL, REST APIs","Python, Django, MySQL, REST APIs",4,0,0,32.115
+TC003,Amali Fernando,PARTIALLY_MATCHED,PARTIALLY_MATCHED,True,"Python, Django, REST APIs","Python, Django, PostgreSQL, REST APIs, Git",3,2,0,36.167
+TC004,Kamal Perera,PARTIALLY_MATCHED,NOT_MATCHED,False,"Python, Django, MySQL, REST APIs","Python, Django, MySQL, REST APIs, Git",4,1,0,36.195
+TC005,Saman Jayasinghe,NOT_MATCHED,NOT_MATCHED,True,MySQL,,0,0,1,36.732
+TC006,Ishara Silva,MATCHED,PARTIALLY_MATCHED,False,"Python, Django, MySQL, REST APIs","Python, Django, MySQL, REST APIs",4,0,0,33.95
+TC007,Ruwan Perera,PARTIALLY_MATCHED,ERROR,False,"Python, MySQL",,0,0,0,0.0
+TC008,Tharushi Fernando,NOT_MATCHED,PARTIALLY_MATCHED,False,Python,"Python, Flask, PostgreSQL, JavaScript, Git",1,4,0,29.291
+TC009,Kasun Silva,INSUFFICIENT_INFORMATION,PARTIALLY_MATCHED,False,"Python, Django, MySQL, REST APIs","Python, Django, MySQL, REST APIs, Git",4,1,0,33.149
+TC010,Dilshan Kumara,INSUFFICIENT_INFORMATION,NOT_MATCHED,False,,,0,0,0,30.71
+TC011,Nadeesha Weerasinghe,MATCHED,PARTIALLY_MATCHED,False,"Python, Django, MySQL, REST APIs","Python, Django, MySQL, REST APIs",4,0,0,34.165
+TC012,Mahesh Gunawardena,MATCHED,PARTIALLY_MATCHED,False,"Python, Django, MySQL, REST APIs","Python, Django, MySQL, REST APIs",4,0,0,36.485
+TC013,Chamodi Rajapaksa,MATCHED,PARTIALLY_MATCHED,False,"Python, Django, MySQL, REST APIs","Python, Django, MySQL, REST APIs",4,0,0,33.296
+TC014,Lakshan Rodrigo,MATCHED,PARTIALLY_MATCHED,False,"Python, Django, MySQL, REST APIs","Python, Django, MySQL, REST APIs",4,0,0,30.978
+TC015,Dinithi Samarasinghe,MATCHED,MATCHED,True,"Python, Django, MySQL, REST APIs","Python, Django, MySQL, REST APIs",4,0,0,30.869
+TC016,Ravindu Fonseka,PARTIALLY_MATCHED,NOT_MATCHED,False,"Python, Django, MySQL, REST APIs","Python, Django, MySQL, REST APIs",4,0,0,30.995
+TC017,Sanduni Dias,PARTIALLY_MATCHED,PARTIALLY_MATCHED,True,"Python, Django, REST APIs","Python, Django, REST APIs",3,0,0,40.216
+TC018,Pradeep Jayawardana,PARTIALLY_MATCHED,PARTIALLY_MATCHED,True,"Python, MySQL, REST APIs","Python, MySQL, REST APIs",3,0,0,36.28
+TC019,Harsha Wickramasinghe,NOT_MATCHED,PARTIALLY_MATCHED,False,Python,"Python, Flask",1,1,0,41.845
+TC020,Thisara Madushanka,NOT_MATCHED,NOT_MATCHED,True,MySQL,,0,0,1,40.8
+TC021,Senali Karunaratne,NOT_MATCHED,NOT_MATCHED,True,,,0,0,0,34.001
+TC022,Oshadha Pathirana,NOT_MATCHED,NOT_MATCHED,True,MySQL,,0,0,1,32.488
+TC023,Pawani Jayasekara,NOT_MATCHED,PARTIALLY_MATCHED,False,Python,"Python, SQL, Pandas, PostgreSQL",1,3,0,32.462
+TC024,Chathura Ekanayake,NOT_MATCHED,PARTIALLY_MATCHED,False,Python,"Python, Linux, Git",1,2,0,33.47
+TC025,Anusha Senanayake,PARTIALLY_MATCHED,PARTIALLY_MATCHED,True,"Python, REST APIs","Python, REST APIs",2,0,0,34.442
+TC026,Buddhika Gunasekara,MATCHED,PARTIALLY_MATCHED,False,"Python, Django, MySQL, REST APIs","Python, Django, MySQL, REST APIs",4,0,0,37.915
+TC027,Iresha Abeywardena,PARTIALLY_MATCHED,PARTIALLY_MATCHED,True,"Python, Django, REST APIs","Python, Django, REST APIs",3,0,0,37.122
+TC028,Supun Hettiarachchi,PARTIALLY_MATCHED,PARTIALLY_MATCHED,True,"Python, MySQL",Python,1,0,1,36.953
+TC029,Nethmi Bandara,PARTIALLY_MATCHED,PARTIALLY_MATCHED,True,"Python, REST APIs","Python, REST APIs",2,0,0,34.498
+TC030,Sasanka Rathnayake,NOT_MATCHED,NOT_MATCHED,True,,,0,0,0,39.475
+TC031,Dulanja Perera,NOT_MATCHED,NOT_MATCHED,True,Python,"Python, SQL",1,1,0,43.279
+TC032,Malsha Liyanage,NOT_MATCHED,PARTIALLY_MATCHED,False,Python,"Python, Flask",1,1,0,38.559
+TC033,Kavinda Dissanayake,MATCHED,PARTIALLY_MATCHED,False,"Python, Django, MySQL, REST APIs","Python, Django, MySQL, REST APIs",4,0,0,39.228
+TC034,Udari Wijesinghe,PARTIALLY_MATCHED,NOT_MATCHED,False,"Python, Django, MySQL, REST APIs","Python, Django, MySQL, REST APIs, Git",4,1,0,38.88
+TC035,Pasindu Silva,PARTIALLY_MATCHED,PARTIALLY_MATCHED,True,"Python, Django, REST APIs","Python, Django, REST APIs",3,0,0,40.458
+TC036,Gayani Fernando,PARTIALLY_MATCHED,PARTIALLY_MATCHED,True,"Python, Django, MySQL","Python, Django, MySQL",3,0,0,41.63
+TC037,Milinda Gamage,PARTIALLY_MATCHED,PARTIALLY_MATCHED,True,"Python, Django, REST APIs","Python, Django",2,0,1,43.71
+TC038,Thejani De Silva,NOT_MATCHED,PARTIALLY_MATCHED,False,Python,"Python, SQL",1,1,0,36.641
+TC039,Lasith Mendis,NOT_MATCHED,PARTIALLY_MATCHED,False,Python,"Python, Linux",1,1,0,39.859
+TC040,Yasasini Kodituwakku,MATCHED,PARTIALLY_MATCHED,False,"Python, Django, MySQL, REST APIs","Python, Django, MySQL, REST APIs, JavaScript",4,1,0,40.634
+TC041,Janith Nanayakkara,PARTIALLY_MATCHED,PARTIALLY_MATCHED,True,"Python, MySQL",Python,1,0,1,39.958
+TC042,Imasha Premachandra,NOT_MATCHED,PARTIALLY_MATCHED,False,Python,"Python, SQL",1,1,0,33.405
+TC043,Chanaka Peiris,NOT_MATCHED,PARTIALLY_MATCHED,False,Python,"Python, Excel, SQL",1,2,0,28.926
+TC044,Dinara Hewage,NOT_MATCHED,NOT_MATCHED,True,,,0,0,0,31.12
+TC045,Rashmi Vithanage,PARTIALLY_MATCHED,PARTIALLY_MATCHED,True,"Python, MySQL","Python, MySQL",2,0,0,32.694
+TC046,Nuwanika Senarath,PARTIALLY_MATCHED,PARTIALLY_MATCHED,True,"Python, Django, REST APIs","Python, Django, REST APIs",3,0,0,23.241
+TC047,Shehan Udawatta,INSUFFICIENT_INFORMATION,PARTIALLY_MATCHED,False,"Python, Django, MySQL, REST APIs","Python, Django, MySQL, REST APIs, Git",4,1,0,21.943
+TC048,Minoli Alwis,INSUFFICIENT_INFORMATION,NOT_MATCHED,False,,,0,0,0,18.733
+TC049,Aruna Kularatne,INSUFFICIENT_INFORMATION,NOT_MATCHED,False,,,0,0,0,22.025
+TC050,Thilini Ranaweera,MATCHED,PARTIALLY_MATCHED,False,"Python, Django, MySQL, REST APIs","Python, Django, MySQL, REST APIs",4,0,0,24.454

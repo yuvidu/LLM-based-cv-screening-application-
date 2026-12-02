@@ -1,0 +1,9 @@
+requests
+python-dotenv
+pydantic
+pandas
+scikit-learn
+matplotlib
+seaborn
+pytest
+pypdf
